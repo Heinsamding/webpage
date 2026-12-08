@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Heinsamding"
+title                    : "Heinsamding Thou"
 title_separator          : "-"
-name                     : &name "Sam"
-description              : &description "From Nagaland, India"
+name                     : &name "Heinsamding Thou"
+description              : &description "PhD candidate in HCI and mobile networked systems at IIT Bombay, on the job market for academic and industry roles"
 url                      : "https://heinsamding.github.io"
 baseurl                  : "/webpage" # the subpath of your site, e.g. "/blog"
 repository               : #
@@ -25,9 +25,9 @@ author:
   avatar           : "profile.png"
   name             : "Heinsamding Thou"
   pronouns         : # example: "she/her"  
-  bio              : "PhD Scholar"
-  location         : "Mumbai"
-  employer         : "CSE IIT Bombay"
+  bio              : "PhD candidate, HCI & mobile networked systems. On the job market (2027)."
+  location         : "Mumbai, India"
+  employer         : "CSE, IIT Bombay"
   uri              : "https://www.cse.iitb.ac.in/"
   email            : "heinsamding@cse.iitb.ac.in" 
 

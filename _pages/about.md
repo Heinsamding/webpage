@@ -1,33 +1,52 @@
 ---
 permalink: /
-title: #
+title: "Heinsamding Thou"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-Hello there! Thank you for visiting my webpage. I am currently a PhD Scholar in CSE Department in IIT Bombay. I am working with [Prof. Bhaskaran Raman](https://www.cse.iitb.ac.in/~br/webpage/). I am from the NorthEast part of India, [Nagaland](https://www.google.com/search?client=ubuntu-sn&channel=fs&q=nagaland). 
+<div class="notice--info" markdown="1">
+**I am on the job market.** I finish my PhD at IIT Bombay in 2027 and am looking for **postdoctoral and faculty positions** in HCI and mobile/networked systems, and **industry roles** (research scientist, UX researcher, software engineer) in communication, mobile, and networked products.
+[Download my CV (PDF)]({{ site.baseurl }}/assets/cv.pdf) · [Email me](mailto:heinsamding@cse.iitb.ac.in)
+</div>
 
-Current Work in IITB
+I am a PhD candidate in the [Department of Computer Science and Engineering, IIT Bombay](https://www.cse.iitb.ac.in/), advised by [Prof. Bhaskaran Raman](https://www.cse.iitb.ac.in/~br/webpage/). My work sits where **human–computer interaction meets networked systems**: I build working mobile communication systems and run user studies to understand how people experience, and adapt to, poor networks.
+
+Research
 ------
-I am working with [Prof. Bhaskaran Raman](https://www.cse.iitb.ac.in/~br/webpage/), exploring how to improve user experience for VoIP audio calls during poor network. Part of our work was published in IndiaHCI which you can see it in the Publications section.
+VoIP calls over poor mobile networks fail in ways users can't see: audio arrives late or not at all, and people talk over each other or repeat themselves. My thesis asks what happens when we **make the network visible** and give users control over it.
 
+* **Making delay and loss visible.** A VoIP interface that shows speakers whether their audio has reached the listener raised call quality ratings (MOS 2.6 → 3.7) and cut unintentional step-overs by about 35%. *([IndiaHCI 2024]({{ site.baseurl }}/publications/))*
+* **Rethinking the 400 ms rule.** When users can see the delay, every participant (61/61) chose reliable audio over low delay, and they tolerated one-way delays of 1.2–1.6 s, three to four times the ITU guideline. *([MobileHCI 2026 / PACM HCI]({{ site.baseurl }}/publications/))*
+* **Poor networks as a situational impairment.** Comparing my prototype with WhatsApp and Microsoft Teams on real and emulated poor networks, letting users trade delay for reliable audio reduced conversational breakdowns such as re-attempts (40% fewer than Teams under bursty loss). *(thesis, in preparation)*
 
-Courses done in IITB
+What I build
 ------
-CS 744 - Design and Engineering of Computing Systems by Prof. [Mythili Vutukuru](https://www.cse.iitb.ac.in/~mythili/)
+* **An end-to-end VoIP system**, built from scratch: Android client, control server and data forwarder (Java, Python, C++), with ACK-based delay/loss measurement, a dynamic playout delay (jitter buffer), and retransmission over UDP.
+* **A network measurement app** that logs loss and RTT on live mobile networks. Its data showed that mobile packet loss is highly bursty.
+* **Controlled and in-the-wild user studies**: study design, network emulation (`tc`), MOS and behavioural measures, and statistical analysis.
 
-CS 743 - Wireless Networks by Prof. [Bhaskaran Raman](https://www.cse.iitb.ac.in/~br/webpage/)
-
-CS 681 - Performance Analysis of Computer Systems and Network by Prof. [Varsha Apte](https://www.cse.iitb.ac.in/~varsha/)
-
-CS 780 - Critical Thinking for the Digital Age by Prof. [Om P. Damani](https://www.cse.iitb.ac.in/~damani/)
+Skills
+------
+**Research:** user study design, mixed-methods evaluation, statistical analysis, expert reviews, academic writing  
+**Engineering:** Android development, Java, Python, C++, socket and UDP programming, VoIP/real-time media, Linux networking and traffic shaping  
+**Teaching:** Teaching assistant for the Computer Networks Lab (IIT Bombay)
 
 Education
 ------
-PhD Scholar - [IITB](https://www.cse.iitb.ac.in/) - Jan 2022 - Present
+* **PhD, Computer Science and Engineering**, IIT Bombay, Jan 2022 – 2027 (expected)
+* **M.Tech, Computer Science and Engineering**, [NIT Karnataka, Surathkal](https://cse.nitk.ac.in/), 2019 – 2021
+* **B.Tech, Computer Science and Engineering**, [NIT Nagaland](https://www.nitnagaland.ac.in/index.php/home-cse), 2014 – 2018
 
-M.Tech in CSE - [NITK](https://cse.nitk.ac.in/) - July 2019 - June 2021
+Selected graduate coursework at IIT Bombay: Design and Engineering of Computing Systems (CS 744), Wireless Networks (CS 743), Performance Analysis of Computer Systems and Networks (CS 681), Critical Thinking for the Digital Age (CS 780).
 
-B.Tech in CSE - [NITN](https://www.nitnagaland.ac.in/index.php/home-cse) - August 2014 - June 2018 
+News
+------
+* **Sep 2026:** Presented our paper on tolerable VoIP delay at MobileHCI 2026, Swansea, UK.
+* **Dec 2026:** Pre-synopsis seminar for my PhD thesis.
+
+Contact
+------
+I'm happy to talk about research collaborations, postdoc or faculty openings, and industry roles. Email: [heinsamding@cse.iitb.ac.in](mailto:heinsamding@cse.iitb.ac.in)
