@@ -28,7 +28,7 @@ Research experience
 * **PhD research, Synergy Lab, IIT Bombay** (2022 – present)
   * Designed and built an end-to-end VoIP system (Android client, control server, data forwarder) with real-time delay/loss measurement, dynamic playout delay and retransmission over UDP
   * Ran controlled and in-the-wild user studies (more than 100 participants in total) comparing interface designs and commercial apps (WhatsApp, Microsoft Teams)
-  * Built a mobile network measurement app that showed packet loss on mobile networks is highly bursty
+  * Collected and analysed mobile network measurements (loss and RTT), showing that packet loss on mobile networks is highly bursty
 
 Skills
 ======
