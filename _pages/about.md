@@ -26,7 +26,6 @@ VoIP calls over poor mobile networks fail in ways users can't see: audio arrives
 What I build
 ------
 * **An end-to-end VoIP system**, built from scratch: Android client, control server and data forwarder (Java, Python, C++), with ACK-based delay/loss measurement, a dynamic playout delay (jitter buffer), and retransmission over UDP.
-* **A network measurement app** that logs loss and RTT on live mobile networks. Its data showed that mobile packet loss is highly bursty.
 * **Controlled and in-the-wild user studies**: study design, network emulation (`tc`), MOS and behavioural measures, and statistical analysis.
 
 Skills
