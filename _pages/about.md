@@ -7,8 +7,8 @@ redirect_from:
   - /about.html
 ---
 
-<div class="notice--info" markdown="1">
-**I am on the job market.** I finish my PhD at IIT Bombay in 2027 and am looking for **postdoctoral and faculty positions** in HCI and mobile/networked systems, and **industry roles** (research scientist, UX researcher, software engineer) in communication, mobile, and networked products.
+<div class="notice--info" markdown="1"><div class="notice--info" markdown="1">
+**I am on the job market.** I am a PhD candidate at IIT Bombay. I have completed my pre-synopsis seminar and expect to submit my thesis in **March–April 2027**. I am looking for **postdoctoral and faculty positions** in HCI and mobile/networked systems, and **industry roles** (research scientist, UX researcher, software engineer) in communication, mobile and networked products, starting **mid-2027**.
 
 [Download my CV (PDF)]({{ site.baseurl }}/assets/cv.pdf) [Email me](mailto:heinsamding@cse.iitb.ac.in)
 </div>
