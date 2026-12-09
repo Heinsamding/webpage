@@ -17,11 +17,11 @@ Postdoctoral and faculty positions in HCI and mobile/networked systems, and indu
 
 Education
 ======
-* **PhD, Computer Science and Engineering**, IIT Bombay, 2022 – 2027 (expected)
+* **PhD, Computer Science and Engineering**, IIT Bombay, Jan 2022 – 2027 (expected)
   * Advisor: Prof. Bhaskaran Raman
   * Thesis area: improving the experience of VoIP calls over poor mobile networks through user awareness and control
-* **M.Tech, Computer Science and Engineering**, NIT Karnataka, Surathkal, 2021
-* **B.Tech, Computer Science and Engineering**, NIT Nagaland, 2018
+* **M.Tech, Computer Science and Engineering**, NIT Karnataka, Surathkal, July 2019 – June 2021
+* **B.Tech, Computer Science and Engineering**, NIT Nagaland, Aug 2014 – June 2018
 
 Research experience
 ======
@@ -33,11 +33,24 @@ Research experience
 Skills
 ======
 * **Research:** user study design, mixed methods, statistical analysis, expert reviews
-* **Engineering:** Android, Java, Python, C++, socket/UDP programming, real-time audio, Linux networking and traffic shaping (`tc`)
+* **Programming:** C, C++, Python, Java; Android (Java)
+* **Engineering:** socket/UDP programming, real-time audio, Linux networking and traffic shaping (`tc`)
+* **Tools:** Wireshark, Docker, Mininet
 
 Teaching
 ======
-* Teaching Assistant, Computer Networks Lab, IIT Bombay (Prof. Bhaskaran Raman)
+**Teaching Assistant, IIT Bombay** (Jan 2022 – present)
+* CS348 Computer Networks: Jul–Dec 2026, Jul–Dec 2025 (Prof. Bhaskaran Raman); Jul–Dec 2024 (Prof. Vinay Ribeiro)
+* CS378 Computer Networks Lab: Jul–Dec 2026, Jul–Dec 2025 (Prof. Bhaskaran Raman); Jul–Dec 2024 (Prof. Vinay Ribeiro)
+* CS699 Software Lab: Jan–May 2026 (Prof. Bhaskaran Raman)
+* CS224M Computer Networks Minor: Jan–May 2025 (Prof. Bhaskaran Raman); Jul–Dec 2022 (Prof. Vinay Ribeiro)
+* CS745 Principles of Data and System Security: Jan–May 2024 (Prof. Virendra Singh)
+* CS224 Computer Networks: Jul–Dec 2023 (Prof. Vinay Ribeiro); Jan–May 2023 (Prof. Bhaskaran Raman)
+* CS152/CS154 Abstractions and Paradigms for Programming: Jan–June 2022 (Prof. Rushikesh K. Joshi)
+
+**Teaching Assistant, NIT Karnataka** (Jan – June 2021)
+* CS111 C Programming Lab: May–June 2021
+* CS255 Operating Systems: Jan–Apr 2021
 
 Publications
 ======

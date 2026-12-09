@@ -1,0 +1,235 @@
+/* ==========================================================================
+   CUSTOM STYLES — site polish layered on top of the Academic Pages theme.
+   Edit $accent to change the site's highlight colour everywhere.
+   ========================================================================== */
+
+$accent        : #1f6f8b;   // deep teal
+$accent-dark   : #154e63;
+$accent-soft   : #eaf3f6;
+$ink           : #1f2933;   // main text
+$ink-soft      : #52606d;   // secondary text
+$rule          : #e4e7eb;
+$body-font     : "Inter", -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$heading-font  : "Source Serif 4", Georgia, "Times New Roman", serif;
+
+:root {
+  --global-link-color         : #{$accent};
+  --global-link-color-hover   : #{$accent-dark};
+  --global-link-color-visited : #{$accent};
+  --global-text-color         : #{$ink};
+  --global-text-color-light   : #{$ink-soft};
+  --global-border-color       : #{$rule};
+  --global-masthead-link-color: #{$ink-soft};
+  --global-masthead-link-color-hover: #{$accent};
+}
+
+/* ---------- Typography ---------- */
+
+html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+body,
+.page__content,
+.author__bio,
+.masthead,
+.notice--info,
+.archive {
+  font-family: $body-font;
+}
+
+.page__content {
+  line-height: 1.7;
+  color: $ink;
+
+  p, li { font-size: 1rem; }
+  li { margin-bottom: 0.45em; }
+  strong { color: $ink; font-weight: 600; }
+}
+
+h1, h2, h3, h4,
+.page__title,
+.archive__item-title {
+  font-family: $heading-font;
+  color: $ink;
+  letter-spacing: -0.01em;
+}
+
+.page__title {
+  font-size: 2.1rem;
+  font-weight: 700;
+  margin-bottom: 0.6em;
+}
+
+/* Section headings get a short accent bar instead of a full grey rule */
+.page__content h2 {
+  position: relative;
+  margin-top: 2.2em;
+  padding-bottom: 0.4em;
+  font-size: 1.45rem;
+  font-weight: 600;
+  border-bottom: 1px solid $rule;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 48px;
+    height: 3px;
+    border-radius: 2px;
+    background: $accent;
+  }
+}
+
+/* Links: subtle underline that strengthens on hover */
+.page__content a {
+  text-decoration: none;
+  border-bottom: 1px solid rgba($accent, 0.3);
+  transition: border-color 0.15s ease, color 0.15s ease;
+
+  &:hover { border-bottom-color: $accent; }
+}
+
+/* Inline code (e.g. `tc`) */
+.page__content code {
+  background: $accent-soft;
+  color: $accent-dark;
+  padding: 0.1em 0.4em;
+  border-radius: 4px;
+  font-size: 0.88em;
+}
+
+/* ---------- Job-market callout ---------- */
+
+.notice--info {
+  background: linear-gradient(135deg, $accent-soft 0%, #f6fafb 100%) !important;
+  border: 1px solid rgba($accent, 0.18);
+  border-left: 4px solid $accent;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba($accent, 0.08);
+  padding: 1.2em 1.4em !important;
+  font-size: 0.98rem !important;
+  line-height: 1.65;
+  color: $ink;
+
+  p:last-child { margin-bottom: 0; }
+
+  /* CV / email links render as buttons */
+  a {
+    display: inline-block;
+    margin: 0.2em 0.5em 0 0;
+    padding: 0.35em 0.95em;
+    border-radius: 999px;
+    border: 1px solid $accent !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none !important;
+    transition: all 0.15s ease;
+  }
+  a:first-of-type { background: $accent; color: #fff !important; }
+  a:first-of-type:hover { background: $accent-dark; border-color: $accent-dark !important; }
+  a:not(:first-of-type) { color: $accent !important; background: #fff; }
+  a:not(:first-of-type):hover { background: $accent-soft; }
+}
+
+/* ---------- Sidebar / author profile ---------- */
+
+.author__avatar img {
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
+
+  @include breakpoint($large) {
+    width: 170px;
+    height: 170px;
+    max-width: 170px;
+    padding: 4px;
+    background: #fff;
+    border: 2px solid rgba($accent, 0.35);
+    box-shadow: 0 6px 18px rgba(31, 41, 51, 0.12);
+  }
+}
+
+.author__name {
+  font-family: $heading-font;
+  font-size: 1.3rem;
+  color: $ink;
+}
+
+.author__bio {
+  color: $ink-soft;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.author__urls {
+  a { color: $ink-soft; transition: color 0.15s ease; }
+  a:hover { color: $accent; }
+  i, .fas, .fab, .ai { color: $accent; }
+}
+
+/* ---------- Masthead / navigation ---------- */
+
+.masthead {
+  border-bottom: 1px solid $rule;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: saturate(180%) blur(8px);
+  -webkit-backdrop-filter: saturate(180%) blur(8px);
+}
+
+.greedy-nav {
+  background: transparent;
+
+  a {
+    color: $ink-soft !important;
+    font-weight: 500;
+    transition: color 0.15s ease;
+    &:hover { color: $accent !important; }
+  }
+
+  .masthead__menu-item--lg a,
+  .site-title {
+    font-family: $heading-font;
+    font-weight: 700;
+    color: $ink !important;
+    font-size: 1.15rem;
+  }
+
+  .visible-links a::before { background: $accent; height: 2px; }
+}
+
+/* ---------- Archive lists (publications, talks) ---------- */
+
+.archive__item {
+  padding: 1em 1.2em;
+  margin-bottom: 1em;
+  border: 1px solid $rule;
+  border-radius: 10px;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+
+  &:hover {
+    border-color: rgba($accent, 0.35);
+    box-shadow: 0 6px 18px rgba(31, 41, 51, 0.07);
+  }
+}
+
+.archive__item-title {
+  margin-top: 0;
+  font-size: 1.12rem;
+  a { border-bottom: none; text-decoration: none; }
+  a:hover { color: $accent-dark; }
+}
+
+/* Archive section headings (Journal Articles, etc.) match page h2 */
+.archive h2 { font-size: 1.35rem; font-weight: 600; }
+
+.archive__item-excerpt,
+.archive__item p { color: $ink-soft; }
+
+/* ---------- Footer ---------- */
+
+.page__footer {
+  background: #f7f9fa;
+  border-top: 1px solid $rule;
+  color: $ink-soft;
+}
